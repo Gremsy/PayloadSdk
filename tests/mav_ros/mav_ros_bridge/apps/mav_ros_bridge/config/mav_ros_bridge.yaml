@@ -1,0 +1,16 @@
+/**:
+  ros__parameters:
+    # Connection to the payload app:
+    #   UDP   : "udp://[listen_ip]:listen_port@payload_ip:payload_port"
+    #   Serial: "serial:///dev/ttyUSB0:921600"
+    connection_url: "udp://:14570@127.0.0.1:14566"
+
+    bridge_system_id: 1           # bridge system_id
+    bridge_component_id: 191      # bridge component_id (MAV_COMP_ID_ONBOARD_COMPUTER)
+
+    payload_system_id: 1
+    payload_component_id: 26      # MAV_COMP_ID_USER2
+    gimbal_system_id: 1
+    gimbal_component_id: 154      # MAV_COMP_ID_GIMBAL
+    camera_system_id: 1
+    camera_component_id: 100      # MAV_COMP_ID_CAMERA
